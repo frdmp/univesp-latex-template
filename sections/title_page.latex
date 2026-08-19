@@ -1,0 +1,50 @@
+\begin{titlepage}
+\centering
+\fontsize{14pt}{16pt}\selectfont
+\textbf{UNIVERSIDADE VIRTUAL DO ESTADO DE SÃO PAULO}
+
+\vfill
+
+NOME PARTICIPANTES
+
+\vfill
+
+\textbf{NOME DO PROJETO}
+
+\vfill
+
+\fbox{
+\begin{minipage}[t][3\height][c]{\textwidth}
+\centering
+Vídeo de apresentação do Projeto Integrador\par
+LINK DO VÍDEO
+\end{minipage}
+}
+
+\vfill
+NOME DA CIDADE - São Paulo\par
+ANO
+\clearpage
+\centering
+\textbf{UNIVERSIDADE VIRTUAL DO ESTADO DE SÃO PAULO}
+
+\vfill
+
+NOME PARTICIPANTES
+
+\vfill
+
+\textbf{NOME DO PROJETO}
+
+\vfill
+
+\begingroup
+\epigraph{\fontsize{12pt}{14pt}\selectfont Relatório Técnico-Científico apresentado na disciplina de Projeto Integrador para o curso de NOME DO CURSO da Universidade Virtual do Estado de São Paulo (UNIVESP)}{}
+\endgroup
+
+\vfill
+NOME DA CIDADE - São Paulo\par
+ANO
+\thispagestyle{empty}
+\clearpage
+\end{titlepage}

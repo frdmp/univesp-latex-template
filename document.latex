@@ -1,0 +1,46 @@
+\documentclass[a4paper,12pt]{article}
+\usepackage{float}
+\usepackage[tmargin=3cm, lmargin=3cm, bmargin=2cm, rmargin=2cm]{geometry}
+\usepackage{amsmath}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{color}
+\usepackage{epigraph}
+\usepackage[utf8]{inputenc}
+\usepackage{csquotes}
+\usepackage[style=abnt, backend=biber, bibencoding=utf8]{biblatex}
+\usepackage{fancyhdr}
+\usepackage{import}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead{}
+\fancyhead[L]{\leftmark}
+\fancyhead[R]{\thepage}
+\setlength{\headheight}{16pt}
+\linespread{1.25}
+
+\addbibresource{document.bib}
+\renewcommand{\lstlistingname}{Algoritmo}
+\renewcommand{\lstlistlistingname}{Lista de Algoritmos}
+
+\lstdefinestyle{mystyle}{
+    captionpos=t,                    
+    frame=single
+}
+
+\begin{document}
+\import{sections/}{title_page.latex}
+\fontsize{12pt}{14pt}\selectfont
+\import{sections/}{summary.latex}
+\import{sections/}{table_of_content.latex}
+\import{sections/}{introduction.latex}
+\setcounter{page}{1}
+\import{sections/}{development.latex}
+\import{sections/}{results.latex}
+\import{sections/}{considerations.latex}
+\import{sections/}{bibliography.latex}
+\end{document}

@@ -1,0 +1,15 @@
+\listoffigures
+\thispagestyle{empty}
+\clearpage
+
+\listoftables
+\thispagestyle{empty}
+\clearpage
+
+\lstlistoflistings
+\thispagestyle{empty}
+\clearpage
+
+\tableofcontents
+\thispagestyle{empty}
+\clearpage
